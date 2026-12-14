@@ -1,0 +1,4 @@
+name: "Star Viper"
+description: "Side-scrolling 3D space shooter through a neon prism nebula. Pilot the Vic Viper, blast Sine Darts, Ring Cruisers, and Crystal Turrets, and reach the Warp Gate."
+engine:
+  core: 2
