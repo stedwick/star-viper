@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="theme-color" content="#1a1b26" />
+    <meta name="description" content="Star Viper — Side-scrolling 3D space shooter through a neon prism nebula to the Warp Gate." />
+    <link rel="icon" type="image/svg+xml" href="./src/icon.svg" />
+    <title>Star Viper · Philip Brocoum</title>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <div id="hud">
+      <div id="hud-left">
+        <div id="shields" aria-label="Shields">
+          <span class="pip"></span>
+          <span class="pip"></span>
+          <span class="pip"></span>
+        </div>
+        <div id="progress-wrap">
+          <span class="dim stage-label">STAGE 1</span>
+          <div id="progress-bar"><div id="progress-fill"></div></div>
+          <span id="score">0%</span>
+        </div>
+      </div>
+      <div id="hud-right">
+        <span class="dim">BEST <strong id="best">—</strong></span>
+        <button id="btn-help" class="hud-btn" type="button" aria-label="Controls">?</button>
+        <button id="btn-pause" class="hud-btn" type="button">Pause</button>
+        <button id="btn-mute" class="hud-btn" type="button">SFX ON</button>
+      </div>
+    </div>
+
+    <div id="title" class="screen show">
+      <div class="card">
+        <p class="eyebrow">PHILIP BROCOUM · PRISM NEBULA</p>
+        <h1>STAR VIPER</h1>
+        <p>Fly through the prism nebula, blast alien waves, and reach the Warp Gate.</p>
+        <p class="hint"><span class="key">↑ ↓ ← →</span> / <span class="key">W A S D</span> + <span class="key">Space</span>, or <span class="key">Drag</span> to fly &amp; auto-fire</p>
+        <div class="actions">
+          <button id="btn-start" class="cta" type="button">Launch</button>
+          <button id="btn-title-help" class="secondary" type="button">Controls</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="paused" class="screen">
+      <div class="card">
+        <h1>PAUSED</h1>
+        <p>Press <span class="key">Esc</span> or <span class="key">P</span> to resume</p>
+        <div class="actions">
+          <button id="btn-resume" class="cta" type="button">Resume</button>
+          <button id="btn-restart-pause" class="secondary" type="button">Restart</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="over" class="screen">
+      <div class="card">
+        <h1 id="over-title">GAME OVER</h1>
+        <p id="over-detail"></p>
+        <p id="over-best" class="key"></p>
+        <div class="actions">
+          <button id="btn-again" class="cta" type="button">Fly Again</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="help" class="screen">
+      <div class="card">
+        <h1>CONTROLS</h1>
+        <table>
+          <tr><td class="key">↑ ↓ ← → / W A S D</td><td>Fly in all directions</td></tr>
+          <tr><td class="key">Space / Z / J (hold)</td><td>Fire twin plasma lasers</td></tr>
+          <tr><td class="key">Mouse / Touch drag</td><td>Steer &amp; auto-fire</td></tr>
+          <tr><td class="key">Esc / P</td><td>Pause or resume</td></tr>
+          <tr><td class="key">M</td><td>Sound &amp; music on or off</td></tr>
+        </table>
+        <div class="actions">
+          <button id="btn-help-close" class="cta" type="button">Close</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

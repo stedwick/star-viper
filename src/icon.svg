@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="56" fill="#23214a"/>
+  <!-- Thruster flame -->
+  <polygon points="34,128 84,104 76,128 84,152" fill="#ff7b54"/>
+  <!-- Swept fins -->
+  <polygon points="78,108 118,56 144,104" fill="#4ce0d2"/>
+  <polygon points="78,148 118,200 144,152" fill="#4ce0d2"/>
+  <!-- Twin-prong Vic Viper hull -->
+  <polygon points="74,104 162,98 220,116 172,126 172,130 220,140 162,158 74,152 86,128" fill="#f0f6ff"/>
+  <!-- Glowing cockpit -->
+  <polygon points="118,116 156,120 156,136 118,140" fill="#ff7b54"/>
+</svg>
