@@ -216,8 +216,32 @@ function tickSynth() {
   }
 }
 
+const earned = new Set();
+function medal(name, title) {
+  if (!me || earned.has(name)) return;
+  earned.add(name);
+  for (const p of having('player','feats')) if (p.player === me) {
+    if (name === 'chain') p.feats.chain = true;
+    if (name === 'ring') p.feats.ring = true;
+    if (name === 'warp') p.feats.warp = true;
+  }
+  if (title) page.moment(title, 6, 2);
+}
 function handleEvents() {
   for (const ev of sim.events) {
+    if (ev.type === 'kill') {
+      if (ev.big) medal('ring', 'Took down a Ring Cruiser');
+      if (ev.combo === 4) medal('chain', 'Four ships in one chain');
+      if (ev.combo === 8 && !earned.has('maxCombo')) {
+        earned.add('maxCombo');
+        page.moment('Max combo in the Prism Nebula', 7, 2);
+      }
+    } else if (ev.type === 'win') {
+      medal('warp');
+      page.moment(sim.shields === 1 ? 'One shield left and I made the gate' : 'Through the Warp Gate!', 9, 2);
+    } else if (ev.type === 'die' && sim.score >= 90) {
+      page.moment('So close to the Warp Gate', 7, 2);
+    }
     if (ev.type === "start") playTone(440, 0.12, "square", 880, 0.08);
     else if (ev.type === "fire") playTone(760 + (Math.random() - 0.5) * 90, 0.06, "square", 280, 0.06);
     else if (ev.type === "efire") playTone(300, 0.08, "triangle", 180, 0.05);

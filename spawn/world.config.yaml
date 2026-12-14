@@ -2,3 +2,8 @@ name: "Star Viper"
 description: "Side-scrolling 3D space shooter through a neon prism nebula. Pilot the Vic Viper, blast Sine Darts, Ring Cruisers, and Crystal Turrets, and reach the Warp Gate."
 engine:
   core: 2
+achievements:
+  chain: { name: "Chain Lightning", description: "Chain four enemy kills in one combo.", trophy: trophies/chain.json }
+  ring: { name: "Ring Breaker", description: "Destroy a Ring Cruiser.", trophy: trophies/ring.json }
+  warp: { name: "Prism Pilot", description: "Reach the Warp Gate and clear Stage 1.", trophy: trophies/warp.json }
+cover: "https://spawnfile.io/dev/character-assets/1797212366519-box-art-8582baaf-a4fd-471c-ac8e-c2a8a55ad7f6-keyart-sh-nen-manga-splash-1797212335231-1797212366519-x1536.webp"
